@@ -1,0 +1,6 @@
+LUCKFOX-CORE3566 BOARD
+M:    necktwi necktwi@ferryfair.com
+S:    Maintained
+F:    board/luckfox/core3566/
+F:    include/configs/rk3566-core3566.h
+F:    configs/core3566-rk3566_defconfig

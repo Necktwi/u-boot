@@ -1,0 +1,37 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+
+#include "rk356x-u-boot.dtsi"
+
+/ {
+	chosen {
+		stdout-path = "serial2:1500000n8";
+		u-boot,spl-boot-order = "same-as-spl", &sdmmc0, &sdhci;
+	};
+};
+
+&sdhci {
+	status = "okay";
+	bootph-all;
+};
+
+&sdmmc0 {
+	status = "okay";
+	bootph-all;
+};
+
+&uart2 {
+	bootph-all;
+	status = "okay";
+};
+
+&i2c0 {
+	bootph-all;
+};
+
+&rk809 {
+	bootph-all;
+};
+
+&pmic_int {
+	bootph-all;
+};

@@ -1,0 +1,15 @@
+if TARGET_LUCKFOX_CORE3566
+
+config SYS_BOARD
+	default "core3566"
+
+config SYS_VENDOR
+	default "luckfox"
+
+config SYS_CONFIG_NAME
+	default "rk3566-core3566"
+
+config BOARD_SPECIFIC_OPTIONS # dummy
+	def_bool y
+
+endif
